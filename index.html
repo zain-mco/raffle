@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Join Lucky Wheel</title>
+    <link rel="stylesheet" href="static/style.css" />
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="brand">
+                <span class="brand-logo" aria-hidden="true">🎯</span>
+                <span class="brand-text">MCO Lucky Wheel</span>
+            </div>
+
+        </div>
+    </header>
+
+    <main>
+        <section class="hero container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <div class="badge">Fair • Real-time • Fun</div>
+                    <h1>Spin. Win. Celebrate.</h1>
+                    <p class="hero-sub">
+                        Join your event's raffle in seconds. Enter your Round name and details to be part of a
+                        transparent, exciting draw hosted live.
+                    </p>
+                    <!-- <ul class="hero-points">
+                        <li><span>⚡</span> Instant participation and updates</li>
+                        <li><span>🔒</span> Secure & unique registrations</li>
+
+                    </ul> -->
+                </div>
+                <div class="hero-form">
+                    <div class="card join-card">
+                        <h1>Join Lucky Wheel</h1>
+                        <p class="subtle">Enter your details to join the draw</p>
+                        <form id="joinForm" class="form">
+                            <label>Round Name
+                                <input name="session" id="session" type="text" placeholder="provided by host"
+                                    required />
+                            </label>
+                            <label>Participant Type
+                                <select name="participant_type" id="participant_type" required>
+                                    <option value="">Select type...</option>
+                                    <option value="moderator-speakers-committee">Moderator - Speakers - Committee
+                                    </option>
+                                    <option value="attendee">Attendee</option>
+                                </select>
+                            </label>
+                            <label id="reg_no_label">Registration Number As Given On The Badge
+                                <input name="reg_no" id="reg_no" type="text" placeholder="e.g. A123" required />
+                            </label>
+                            <label>Full Name
+                                <input name="full_name" id="full_name" type="text" placeholder="e.g. Jane Doe"
+                                    required />
+                            </label>
+                            <button class="primary" type="submit">Join</button>
+                        </form>
+                        <p id="status" class="status"></p>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-accent" aria-hidden="true"></div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <span>© <span id="year"></span> MCO Lucky Wheel</span>
+
+        </div>
+    </footer>
+
+    <script>
+        // Set current year in footer without blocking anything else
+        (function () {
+            var y = document.getElementById('year');
+            if (y) y.textContent = new Date().getFullYear();
+        })();
+    </script>
+    <script src="static/network-bg.js"></script>
+    <script src="static/join.js?v=3"></script>
+</body>
+
+</html>

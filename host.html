@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lucky Wheel</title>
+    <link rel="stylesheet" href="static/style.css" />
+</head>
+
+<body class="host-page">
+    <div class="container host">
+        <h1>MCO Lucky Wheel</h1>
+        <div class="top-bar">
+            <div class="stat">
+                <span class="label">Participants</span>
+                <span id="participantsCount" class="value">0</span>
+            </div>
+        </div>
+        <div class="controls">
+            <label>Round Name:
+                <input id="sessionInput" type="text" placeholder="e.g. morning-session" />
+            </label>
+            <button id="startSessionBtn">Start/Load Session</button>
+            <button id="closeSessionBtn" disabled>Close Session</button>
+        </div>
+
+        <div class="grid">
+            <div class="panel wheel-panel">
+
+                <div id="wheelWrap" class="wheel-wrap">
+                    <canvas id="wheelCanvas"></canvas>
+                </div>
+                <div class="wheel-actions">
+                    <button id="spinBtn" disabled>Spin the Wheel</button>
+                </div>
+                <div id="winnerBox" class="winner hidden"></div>
+                <div id="postActions" class="post-actions hidden">
+                    <button id="deleteWinnerBtn">Delete Winner</button>
+                    <button id="continueBtn">Continue</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="static/network-bg.js"></script>
+    <script src="static/wheel.js"></script>
+    <script src="static/host.js?v=2"></script>
+</body>
+
+</html>
